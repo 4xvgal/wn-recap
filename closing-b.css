@@ -1,0 +1,13 @@
+/* Version B: the closing lines are pinned while the visitor scrolls; later lines appear after some scrolling.
+   The stage is only as tall as its content, so the gaps above and below match version A. */
+.js-b .closing { display: block; }
+.js-b .closing::after { content: ""; display: block; height: 150vh; }   /* the scroll distance used while pinned */
+.js-b .closing.is-done::after { display: none; }                         /* once everything has been seen, no extra scrolling */
+.js-b .closing__stage {
+  position: sticky; top: 14vh;                 /* the script sets the exact value so that the whole stage fits */
+  display: flex; flex-direction: column; gap: 64px;
+}
+.js-b .step { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
+.js-b .step.is-visible { opacity: 1; transform: none; }
+@media (max-width: 720px) { .js-b .closing__stage { gap: 40px; } }
+@media (prefers-reduced-motion: reduce) { .js-b .step { opacity: 1; transform: none; transition: none; } }

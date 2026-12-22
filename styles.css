@@ -1,0 +1,254 @@
+/* Internship Recap — values taken from the Figma frame "Internship Recap" (1440 wide, auto layout).
+   Colors are the White Noise dark tokens; type is Manrope with the site's weights. */
+
+@font-face {
+  font-family: "Manrope Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url("assets/fonts/manrope-latin-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+    U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Manrope Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url("assets/fonts/manrope-latin-ext-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329,
+    U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+:root {
+  /* color tokens (Figma variables dark/*) */
+  --ink: #f2f2f2;
+  --paper: #181818;
+  --surface: #242424;
+  --muted: #aaaaaa;
+  --rule: #3d3d3d;
+  /* light tokens, used only by the QR panel */
+  --light-paper: #ffffff;
+  --light-ink: #111111;
+
+  --font-sans: "Manrope Variable", Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+    "Noto Sans", Arial, sans-serif;
+
+  /* layout */
+  --page-max: 1440px;
+  --page-pad-x: 96px;
+  --page-pad-y: 160px;
+  --section-gap: 160px;
+}
+
+* { box-sizing: border-box; }
+html { color-scheme: dark; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-optical-sizing: auto;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+h1, h2, h3, p, dl, dd, dt, figure { margin: 0; }
+a { color: inherit; text-decoration: none; }
+.muted { color: var(--muted); }
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap;
+}
+
+/* ---------- type styles (Figma text styles "White Noise/…") ----------
+   Line heights are the whole pixels Figma computes (115% of 32px is 37px, not 36.8px), so rows land on the same pixels as the frame. */
+.t-display  { font-weight: 800; font-size: 72px; line-height: 76px; letter-spacing: -0.055em; }
+.t-h48      { font-weight: 700; font-size: 48px; line-height: 55px; letter-spacing: -0.035em; }
+.t-h36      { font-weight: 700; font-size: 36px; line-height: 41px; letter-spacing: -0.035em; }
+.t-h32      { font-weight: 600; font-size: 32px; line-height: 37px; letter-spacing: -0.035em; }
+.t-title24  { font-weight: 600; font-size: 24px; line-height: 28px; }
+.t-body18   { font-weight: 400; font-size: 18px; line-height: 30px; }
+.t-body16   { font-weight: 400; font-size: 16px; line-height: 26px; }
+.t-label14  { font-weight: 600; font-size: 14px; line-height: 21px; }
+.t-caption14{ font-weight: 400; font-size: 14px; line-height: 21px; }
+.eyebrow    { font-weight: 600; font-size: 14px; line-height: 21px; letter-spacing: 0.08em; }
+
+/* ---------- page ---------- */
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--section-gap);
+  max-width: var(--page-max);
+  margin: 0 auto;
+  padding: var(--page-pad-y) var(--page-pad-x);
+}
+
+.section-head { display: flex; flex-direction: column; gap: 12px; }
+.link:hover, .link:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+
+/* ---------- hero ---------- */
+.hero { display: flex; flex-direction: column; gap: 20px; }
+.counts { display: flex; gap: 64px; padding-top: 40px; }
+.count { display: flex; flex-direction: column; gap: 4px; }
+
+/* ---------- highlights ---------- */
+.highlights { display: flex; flex-direction: column; gap: 96px; }
+.highlight {
+  display: grid;
+  grid-template-columns: 400px minmax(0, 1fr);
+  gap: 64px;
+  padding-top: 48px;
+  border-top: 1px solid var(--rule); /* the Figma frame has a 1px top stroke here; its SVG export omits it */
+  align-items: start;
+}
+.highlight__text { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+
+/* Highlights that compare two or more videos: the text sits above and the media runs the full width,
+   so each video is large enough to read (616 x 481 instead of 384 x 300). */
+.highlight--wide { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+.highlight--wide .highlight__text { max-width: 640px; }
+.highlight--wide .media--pair .slot { height: auto; aspect-ratio: 768 / 600; }
+.highlight--wide .media--triple .slot { height: auto; aspect-ratio: 810 / 600; }  /* 405 x 300 */
+.highlight--wide .media--quad .slot { height: auto; aspect-ratio: 810 / 600; }  /* 300 x 222 */
+.highlight__text .link { overflow-wrap: anywhere; }
+
+.media { display: flex; gap: 16px; min-width: 0; }
+.media--single .slot { height: 490px; }
+/* Two portrait phones side by side: a narrower slot (560 x 490) so the video fills it instead of leaving wide margins. */
+.media--single .slot--narrow { flex: 0 0 560px; max-width: 100%; }
+.media--pair   .slot { height: 300px; }
+.media--triple .slot { height: 240px; }
+.slot { position: relative; flex: 1 1 0; min-width: 0; background: var(--surface); }
+.slot video, .slot img { display: block; width: 100%; height: 100%; object-fit: contain; background: var(--surface); }
+.slot video[hidden], .slot img[hidden] { display: none; }
+.slot__placeholder {
+  position: absolute; inset: 0;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+  border: 1px dashed var(--rule);
+  text-align: center;
+  padding: 0 16px;
+}
+.slot.is-filled .slot__placeholder { display: none; }
+/* A small tag on videos that sit side by side (the label is not part of the video). */
+.slot[data-label].is-filled::after {
+  content: attr(data-label);
+  position: absolute; right: 12px; top: 12px;   /* top right: the screenshots have a back button at the top left */
+  padding: 2px 10px;
+  background: rgba(24, 24, 24, 0.88); color: var(--ink);
+  font-weight: 600; font-size: 14px; line-height: 21px; letter-spacing: 0.02em;
+  pointer-events: none;
+}
+/* Screenshots with a title bar: the tag goes at the bottom left so it never covers the title. */
+.media--quad .slot[data-label].is-filled::after { top: auto; bottom: 10px; right: auto; left: 10px; }
+
+.media--measure { gap: 16px; }
+.measure {
+  flex: 1 1 0; min-width: 0; height: 300px;
+  display: flex; flex-direction: column; justify-content: center; gap: 8px;
+  padding: 32px;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+}
+
+/* ---------- cards (MDK, numbers) ---------- */
+.mdk, .numbers { display: flex; flex-direction: column; gap: 32px; }
+.cards { display: grid; gap: 16px; align-items: stretch; }
+.cards--three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.cards--four  { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.card {
+  display: flex; flex-direction: column; gap: 12px;
+  padding: 32px;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  min-width: 0;
+}
+.card .link, .card .links-inline { overflow-wrap: anywhere; }
+
+/* ---------- closing: two questions, one answer ---------- */
+.closing { display: flex; flex-direction: column; gap: 96px; }
+.closing__questions { display: flex; flex-direction: column; gap: 16px; }
+.closing__q {
+  font-weight: 700; font-size: 56px; line-height: 64px; letter-spacing: -0.035em;
+  color: var(--muted); max-width: 20em;
+}
+.closing__q strong { font-weight: inherit; color: var(--ink); }
+/* The answer sits on a light band that runs edge to edge; it is the only light block on the page.
+   Its type is a step above the questions (72px against 56px). */
+.closing__band {
+  margin-inline: calc(50% - 50vw);
+  padding: 72px max(var(--page-pad-x), calc((100vw - 1248px) / 2));
+  background: var(--light-paper);
+  color: var(--light-ink);
+}
+.closing__answer {
+  font-weight: 800; font-size: 72px; line-height: 76px; letter-spacing: -0.055em;
+  overflow-wrap: anywhere;
+}
+html { overflow-x: clip; }
+
+/* Lines appear one after another as they scroll into view (only when JS is running). */
+.js .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
+.js .reveal.is-visible { opacity: 1; transform: none; }
+
+/* ---------- contact ---------- */
+.contact { display: flex; align-items: center; gap: 64px; }
+.qr { flex: none; padding: 20px; background: var(--light-paper); line-height: 0; }
+.qr img { width: 215px; height: 215px; image-rendering: pixelated; }
+.contact__text { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; flex: 1 1 0; min-width: 0; }
+.npub { color: var(--ink); overflow-wrap: anywhere; }
+
+.copy {
+  appearance: none;
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 14px 24px;
+  border: 0;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: inherit;
+  cursor: pointer;
+  transition: background-color .15s, color .15s, box-shadow .15s;
+}
+.copy:hover { background: #ffffff; }
+.copy.is-copied { background: transparent; box-shadow: inset 0 0 0 1px var(--ink); color: var(--ink); }
+
+.footnote { max-width: 1248px; }
+
+/* ---------- narrower screens (the Figma frame is desktop only; this is a proposal) ---------- */
+@media (max-width: 1100px) {
+  :root { --page-pad-x: 48px; --page-pad-y: 96px; --section-gap: 120px; }
+  .closing__q { font-size: 44px; line-height: 52px; }
+  .closing__answer { font-size: 56px; line-height: 1.05; }
+  .highlight { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .cards--three { grid-template-columns: minmax(0, 1fr); }
+  .media--quad { flex-wrap: wrap; }
+  .media--quad .slot { flex: 1 1 calc(50% - 8px); }
+  .cards--four  { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .contact { gap: 40px; }
+}
+@media (max-width: 720px) {
+  :root { --page-pad-x: 16px; --page-pad-y: 64px; --section-gap: 96px; }
+  .t-display { font-size: clamp(44px, 13vw, 72px); line-height: 1.05; }
+  .t-h48 { font-size: 36px; line-height: 1.15; }
+  .t-h36 { font-size: 28px; line-height: 1.15; }
+  .t-h32 { font-size: 26px; line-height: 1.15; }
+  .counts { flex-wrap: wrap; gap: 32px; }
+  .media--pair, .media--triple, .media--quad, .media--measure { flex-direction: column; }
+  .media--single .slot { height: auto; aspect-ratio: 16 / 10; }
+  .media--single .slot--narrow { flex-basis: auto; width: 100%; aspect-ratio: 560 / 490; }
+  .media--pair .slot, .media--triple .slot { height: auto; aspect-ratio: 16 / 10; }
+  .measure { height: auto; min-height: 200px; }
+  .cards--four { grid-template-columns: minmax(0, 1fr); }
+  .contact { flex-direction: column; align-items: flex-start; gap: 32px; }
+  .highlights { gap: 64px; }
+  .closing { gap: 56px; }
+  .closing__q { font-size: 32px; line-height: 38px; }
+  .closing__band { padding-block: 48px; }
+  .closing__answer { font-size: clamp(36px, 11vw, 44px); }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  .copy { transition: none; }
+  .js .reveal { opacity: 1; transform: none; transition: none; }
+}

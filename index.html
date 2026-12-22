@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Internship Recap</title>
+  <meta name="description" content="17 pull requests, 8 merged, across iOS, macOS and MDK. UI/UX fixes found by using the app.">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Internship Recap">
+  <meta property="og:description" content="17 pull requests, 8 merged, across iOS, macOS and MDK. UI/UX fixes found by using the app.">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/manrope-latin-wght-normal.woff2">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="closing-b.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <main class="page">
+
+    <!-- Hero -->
+    <header class="hero" id="hero">
+      <h1 class="t-display">Internship Recap</h1>
+      <p class="t-h48">17 PRs, 8 merged.</p>
+      <p class="t-body18 muted">8 UI/UX improvements, MDK new feat + fixes</p>
+      <dl class="counts">
+        <div class="count"><dt class="visually-hidden">iOS</dt><dd class="t-h48">8</dd><dd class="t-body16 muted">iOS PRs, all merged</dd></div>
+        <div class="count"><dt class="visually-hidden">macOS</dt><dd class="t-h48">4</dd><dd class="t-body16 muted">macOS PRs</dd></div>
+        <div class="count"><dt class="visually-hidden">MDK</dt><dd class="t-h48">5</dd><dd class="t-body16 muted">MDK PRs</dd></div>
+      </dl>
+    </header>
+
+    <!-- Highlights -->
+    <section class="highlights" aria-labelledby="highlights-title">
+      <header class="section-head">
+        <p class="eyebrow muted">HIGHLIGHTS</p>
+        <h2 class="t-h36" id="highlights-title">Detail improved through testing.</h2>
+      </header>
+
+      <article class="highlight" id="ios-1575">
+        <div class="highlight__text">
+          <p class="eyebrow muted">iOS · MERGED</p>
+          <h3 class="t-h32">Add Profile no longer jumps on Back</h3>
+          <p class="t-body16 muted">Going back from Sign In, the welcome screen bunched up and then dropped into place. The sheet now keeps its full height, as Sign Up does.</p>
+          <p class="t-caption14 muted">Issue #1506 → PR #1575 · In iOS 2026.12.18</p>
+          <a class="t-caption14 link" href="https://github.com/marmot-protocol/whitenoise-ios/pull/1575">github.com/marmot-protocol/whitenoise-ios/pull/1575</a>
+        </div>
+        <div class="media media--single">
+          <div class="slot slot--narrow" data-slot="ios-1575-video">
+            <video controls muted loop playsinline preload="metadata" data-src="assets/video/ios-1575.mp4" aria-label="Before and after: the Add Profile sheet on Back, side by side" hidden></video>
+            <div class="slot__placeholder"><span class="t-label14">Video</span><span class="t-caption14 muted">Before and after, about 10 s</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="highlight" id="ios-1493">
+        <div class="highlight__text">
+          <p class="eyebrow muted">iOS · MERGED</p>
+          <h3 class="t-h32">The message menu stays complete after unlocking</h3>
+          <p class="t-body16 muted">Right after unlocking, the reaction row, Reply and Block were missing for a few seconds. The actions now stay available while the app reconnects.</p>
+          <p class="t-caption14 muted">Issue #1491 → PR #1493 · In iOS 2026.12.18</p>
+          <a class="t-caption14 link" href="https://github.com/marmot-protocol/whitenoise-ios/pull/1493">github.com/marmot-protocol/whitenoise-ios/pull/1493</a>
+        </div>
+        <div class="media media--single">
+          <div class="slot slot--narrow" data-slot="ios-1493-video">
+            <video controls muted loop playsinline preload="metadata" data-src="assets/video/ios-1493.mp4" aria-label="Before and after: the message menu right after unlocking, side by side" hidden></video>
+            <div class="slot__placeholder"><span class="t-label14">Video</span><span class="t-caption14 muted">Lock, unlock, long-press a message, about 10 s</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="highlight highlight--wide" id="macos-1427">
+        <div class="highlight__text">
+          <p class="eyebrow muted">macOS · IN REVIEW</p>
+          <h3 class="t-h32">Closing Chat Info no longer widens the window</h3>
+          <p class="t-body16 muted">At the minimum width, closing the pane grew the window from 940 pt to 1,280 pt. The reduced minimum is now held until the pane has gone.</p>
+          <p class="t-caption14 muted">Issue #1419 → PR #1427</p>
+          <a class="t-caption14 link" href="https://github.com/marmot-protocol/whitenoise-mac/pull/1427">github.com/marmot-protocol/whitenoise-mac/pull/1427</a>
+        </div>
+        <div class="media media--pair">
+          <div class="slot" data-slot="macos-1427-before" data-label="Before">
+            <video controls muted loop playsinline preload="metadata" data-src="assets/video/macos-1427-before.mp4" aria-label="Before: the window grows when Chat Info closes" hidden></video>
+            <div class="slot__placeholder"><span class="t-label14">Before</span><span class="t-caption14 muted">Window grows, about 10 s</span></div>
+          </div>
+          <div class="slot" data-slot="macos-1427-after" data-label="After">
+            <video controls muted loop playsinline preload="metadata" data-src="assets/video/macos-1427-after.mp4" aria-label="After: the window keeps its width when Chat Info closes" hidden></video>
+            <div class="slot__placeholder"><span class="t-label14">After</span><span class="t-caption14 muted">Window stays, about 10 s</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="highlight highlight--wide" id="ios-1504">
+        <div class="highlight__text">
+          <p class="eyebrow muted">iOS · MERGED</p>
+          <h3 class="t-h32">"Switch Profile" reads the same for two profiles</h3>
+          <p class="t-body16 muted">With two profiles the Settings row showed the other profile's name, while three or more showed "Switch Profile", so the same action looked different depending on how many profiles you had. I made it consistent: with more than one profile, the action is always "Switch Profile".</p>
+          <p class="t-caption14 muted">PR #1504, no issue · In iOS 2026.12.18</p>
+          <a class="t-caption14 link" href="https://github.com/marmot-protocol/whitenoise-ios/pull/1504">github.com/marmot-protocol/whitenoise-ios/pull/1504</a>
+        </div>
+        <div class="media media--quad">
+          <div class="slot" data-slot="ios-1504-one" data-label="1 profile · not changed">
+            <img alt="Settings with one profile: the profile card ends with an Add Profile row." data-src="assets/img/ios-1504-1-profile.png" width="810" height="600" loading="lazy" hidden>
+            <div class="slot__placeholder"><span class="t-label14">Screenshot</span><span class="t-caption14 muted">1 profile, not changed</span></div>
+          </div>
+          <div class="slot" data-slot="ios-1504-before" data-label="Before · 2 profiles">
+            <img alt="Settings before the change, with two profiles: the card lists the other profile by name, then an Add Profile row." data-src="assets/img/ios-1504-before-2-profiles.png" width="810" height="600" loading="lazy" hidden>
+            <div class="slot__placeholder"><span class="t-label14">Screenshot</span><span class="t-caption14 muted">Before, 2 profiles</span></div>
+          </div>
+          <div class="slot" data-slot="ios-1504-two" data-label="After · 2 profiles">
+            <img alt="Settings with two profiles: the row reads Switch Profile." data-src="assets/img/ios-1504-2-profiles.png" width="810" height="600" loading="lazy" hidden>
+            <div class="slot__placeholder"><span class="t-label14">Screenshot</span><span class="t-caption14 muted">2 profiles</span></div>
+          </div>
+          <div class="slot" data-slot="ios-1504-three" data-label="3 profiles · not changed">
+            <img alt="Settings with three profiles: the row reads Switch Profile, with two avatars." data-src="assets/img/ios-1504-3-profiles.png" width="810" height="600" loading="lazy" hidden>
+            <div class="slot__placeholder"><span class="t-label14">Screenshot</span><span class="t-caption14 muted">3 profiles, not changed</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="highlight" id="macos-1442">
+        <div class="highlight__text">
+          <p class="eyebrow muted">macOS · DRAFT</p>
+          <h3 class="t-h32">A composer layout fault, found by measuring</h3>
+          <p class="t-body16 muted">Hover changes inside the composer's footer made SwiftUI skip a layout pass. Removing one animation took the warnings from 117 to 216 per run down to 0. The composer disappearing itself was not reproduced.</p>
+          <p class="t-caption14 muted">Issue #1422 → PR #1442</p>
+          <a class="t-caption14 link" href="https://github.com/marmot-protocol/whitenoise-mac/pull/1442">github.com/marmot-protocol/whitenoise-mac/pull/1442</a>
+        </div>
+        <div class="media media--measure">
+          <div class="measure">
+            <p class="eyebrow muted">Before</p>
+            <p class="t-display">117–216</p>
+            <p class="t-caption14 muted">layout warnings per 40 s run</p>
+          </div>
+          <div class="measure">
+            <p class="eyebrow muted">After</p>
+            <p class="t-display">0</p>
+            <p class="t-caption14 muted">five runs, same test</p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- MDK in progress -->
+    <section class="mdk" aria-labelledby="mdk-title">
+      <header class="section-head">
+        <p class="eyebrow muted">ALSO IN PROGRESS</p>
+        <h2 class="t-h36" id="mdk-title">Under the hood: MDK, in review.</h2>
+        <p class="t-body16 muted">Four Rust pull requests: signing in with an encrypted key backup (ncryptsec), plus three fixes found on the way. None merged yet; one has a maintainer's ACK!</p>
+      </header>
+      <div class="cards cards--three">
+        <article class="card">
+          <p class="eyebrow muted">CHANGES REQUESTED · DRAFT</p>
+          <h3 class="t-title24">Sign in with an encrypted key backup</h3>
+          <p class="t-body16 muted">MDK could export a passphrase-encrypted NIP-49 backup, but nothing could sign in with one. The new sign-in decrypts in the core, bounds the scrypt cost before any key derivation, and runs one decryption at a time.</p>
+          <p class="t-caption14 muted">Issues #4150, #4381 → PR #4151</p>
+          <a class="t-caption14 link" href="https://github.com/marmot-protocol/mdk/pull/4151">github.com/marmot-protocol/mdk/pull/4151</a>
+        </article>
+        <article class="card">
+          <p class="eyebrow muted">#4485 ACK · NOT MERGED YET</p>
+          <h3 class="t-title24">A race found while building it</h3>
+          <p class="t-body16 muted">An import could cache the database of an account that was being removed. Split out of the feature into its own issue and fix, with a test that fails without it.</p>
+          <p class="t-caption14 muted">Issue #4484 → PR #4485</p>
+          <p class="t-caption14 muted">"I'd merge this." — maintainer review on #4485</p>
+          <a class="t-caption14 link" href="https://github.com/marmot-protocol/mdk/pull/4485">github.com/marmot-protocol/mdk/pull/4485</a>
+        </article>
+        <article class="card">
+          <p class="eyebrow muted">OPEN</p>
+          <h3 class="t-title24">Two more fixes from the same review</h3>
+          <p class="t-body16 muted">A revealed key lost its insecure marker across the setup reset, and an import acted on another key's account sitting under the same label. Both found while reviewing the feature.</p>
+          <p class="t-caption14 muted">PRs #4507, #4508</p>
+          <p class="t-caption14 links-inline">
+            <a class="link" href="https://github.com/marmot-protocol/mdk/pull/4507">github.com/marmot-protocol/mdk/pull/4507</a>
+            · <a class="link" href="https://github.com/marmot-protocol/mdk/pull/4508">/4508</a>
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- In numbers -->
+    <section class="numbers" aria-labelledby="numbers-title">
+      <header class="section-head">
+        <p class="eyebrow muted">AT A GLANCE</p>
+        <h2 class="t-h36" id="numbers-title">In numbers.</h2>
+      </header>
+      <div class="cards cards--four">
+        <article class="card">
+          <p class="t-display">17</p>
+          <p class="t-title24">in 16 days</p>
+          <p class="t-caption14 muted">Pull requests opened from Dec 6 to Dec 21, across iOS, macOS and MDK.</p>
+        </article>
+        <article class="card">
+          <p class="t-display">8</p>
+          <p class="t-title24">merged</p>
+          <p class="t-caption14 muted">All iOS. Seven are already in iOS 2026.12.18.</p>
+        </article>
+        <article class="card">
+          <p class="t-display">6</p>
+          <p class="t-title24">issues I filed, then fixed myself</p>
+          <p class="t-caption14 muted">Each with a pull request of my own. 2 merged, 4 in review.</p>
+        </article>
+        <article class="card">
+          <p class="t-display">6</p>
+          <p class="t-title24">PRs with no issue</p>
+          <p class="t-caption14 muted">Found and fixed directly. 4 merged (iOS), 2 in review (MDK).</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Closing -->
+    <section class="closing" aria-label="Closing">
+      <div class="closing__stage">
+      <div class="closing__questions">
+        <p class="closing__q step">Need a developer who obsesses over <strong>UI/UX</strong>?</p>
+        <p class="closing__q step">Bugs only a <strong>real user</strong> would find?</p>
+      </div>
+      <div class="closing__band step">
+        <h2 class="closing__answer">Better call Jin.</h2>
+      </div>
+      <!-- Contact -->
+      <section class="contact step" aria-labelledby="contact-title">
+        <div class="qr">
+          <img src="assets/qr.svg" width="215" height="215" alt="QR code: White Noise profile link. Scan it with White Noise.">
+        </div>
+        <div class="contact__text">
+          <p class="eyebrow muted">CONTACT</p>
+          <h2 class="t-h36" id="contact-title">Find me on White Noise.</h2>
+          <p class="t-body16 npub" title="npub1ecad3540vtgdrne8suwufcey2hs2ng8faqxuhscrl27d7xgwk05q0z5drv">npub1ecad3540vtg…5q0z5drv</p>
+          <button class="copy" type="button" data-copy="npub1ecad3540vtgdrne8suwufcey2hs2ng8faqxuhscrl27d7xgwk05q0z5drv" data-label="Copy npub" data-done="Copied">
+            <span class="copy__label t-label14">Copy npub</span>
+          </button>
+          <a class="t-caption14 muted link" href="https://github.com/4xvgal">github.com/4xvgal</a>
+          <span class="visually-hidden" role="status" aria-live="polite" id="copy-status"></span>
+        </div>
+      </section>
+      </div>
+    </section>
+
+    <p class="t-caption14 muted footnote">Counts are pull requests opened from 2026-12-06 to 2026-12-21: iOS 8, macOS 4, MDK 5. Merged: the 8 iOS pull requests.</p>
+  </main>
+
+  <script src="script.js"></script>
+  <script src="closing-b.js"></script>
+</body>
+</html>
