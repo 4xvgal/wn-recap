@@ -25,9 +25,9 @@
       // Remove the extra distance once the stage is released (p = 1), or while the whole track is below the screen.
       // The scroll position is corrected by the same amount, so nothing visible moves.
       if (p >= 1) {
-        const before = track.getBoundingClientRect().height;
+        const y = window.scrollY, before = track.getBoundingClientRect().height;
         track.classList.add("is-done");
-        window.scrollBy(0, -(before - track.getBoundingClientRect().height));
+        window.scrollTo(0, y - (before - track.getBoundingClientRect().height));
       } else if (r.top >= vh) {
         track.classList.add("is-done");
       }

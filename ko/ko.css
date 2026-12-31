@@ -1,0 +1,11 @@
+/* Korean version: Hangul fallback fonts, gentler letter spacing, and line breaks at word boundaries. */
+:root { --font-sans: "Manrope Variable", Manrope, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, sans-serif; }
+html:lang(ko) body { word-break: keep-all; overflow-wrap: break-word; }
+html:lang(ko) .t-display, html:lang(ko) .closing__answer { letter-spacing: -0.03em; }
+html:lang(ko) .t-h48, html:lang(ko) .t-h36, html:lang(ko) .t-h32, html:lang(ko) .closing__q { letter-spacing: -0.02em; }
+html:lang(ko) .t-h32 { line-height: 44px; }
+html:lang(ko) .t-h36 { line-height: 48px; }
+html:lang(ko) .t-body16 { line-height: 26px; }
+html:lang(ko) .t-body18 { line-height: 30px; }
+html:lang(ko) .t-caption14 { line-height: 22px; }
+html:lang(ko) .closing__q { line-height: 72px; }

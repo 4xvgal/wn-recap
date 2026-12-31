@@ -1,5 +1,6 @@
 /* Version B: the closing lines are pinned while the visitor scrolls; later lines appear after some scrolling.
    The stage is only as tall as its content, so the gaps above and below match version A. */
+.js-b, .js-b body { overflow-anchor: none; }   /* the script corrects the scroll position itself; the browser must not do it a second time */
 .js-b .closing { display: block; }
 .js-b .closing::after { content: ""; display: block; height: 150vh; }   /* the scroll distance used while pinned */
 .js-b .closing.is-done::after { display: none; }                         /* once everything has been seen, no extra scrolling */

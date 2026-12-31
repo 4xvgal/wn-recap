@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>트라이얼 리캡</title>
+  <meta name="description" content="iOS, macOS, MDK에 걸쳐 PR 17개, 그중 8개 머지. 앱을 직접 써 보며 찾은 UI/UX 개선.">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="트라이얼 리캡">
+  <meta property="og:description" content="iOS, macOS, MDK에 걸쳐 PR 17개, 그중 8개 머지. 앱을 직접 써 보며 찾은 UI/UX 개선.">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/manrope-latin-wght-normal.woff2">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../closing-b.css">
+  <link rel="stylesheet" href="ko.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <main class="page">
+
+    <!-- Hero -->
+    <header class="hero" id="hero">
+      <h1 class="t-display">트라이얼 리캡</h1>
+      <p class="t-h48">PR 17개, 8개 머지.</p>
+      <p class="t-body18 muted">UI/UX 개선 8건, MDK 신규 기능과 버그 수정</p>
+      <dl class="counts">
+        <div class="count"><dt class="visually-hidden">iOS</dt><dd class="t-h48">8</dd><dd class="t-body16 muted">iOS PR, 전부 머지</dd></div>
+        <div class="count"><dt class="visually-hidden">macOS</dt><dd class="t-h48">4</dd><dd class="t-body16 muted">macOS PR</dd></div>
+        <div class="count"><dt class="visually-hidden">MDK</dt><dd class="t-h48">5</dd><dd class="t-body16 muted">MDK PR</dd></div>
+      </dl>
+    </header>
+
+    <!-- Highlights -->
+    <section class="highlights" aria-labelledby="highlights-title">
+      <header class="section-head">
+        <p class="eyebrow muted">하이라이트</p>
+        <h2 class="t-h36" id="highlights-title">테스트로 다듬은 디테일들</h2>
+      </header>
+
+      <article class="highlight" id="ios-1575">
+        <div class="highlight__text">
+          <p class="eyebrow muted">iOS · 머지됨</p>
+          <h3 class="t-h32">Add Profile이 Back에서 더 이상 튀지 않음</h3>
+          <p class="t-body16 muted">Sign In에서 뒤로 가면 환영 화면이 위로 뭉쳤다가 제자리로 떨어졌습니다. 이제 시트가 Sign Up처럼 항상 전체 높이를 유지합니다.</p>
+          <p class="t-caption14 muted">이슈 #1506 → PR #1575 · iOS 2026.12.18 포함</p>
+          <a class="t-caption14 link" href="https://github.com/marmot-protocol/whitenoise-ios/pull/1575">github.com/marmot-protocol/whitenoise-ios/pull/1575</a>
+        </div>
+        <div class="media media--single">
+          <div class="slot slot--narrow" data-slot="ios-1575-video">
+            <video controls muted loop playsinline preload="metadata" data-src="../assets/video/ios-1575.mp4" aria-label="수정 전과 후: Back을 눌렀을 때의 Add Profile 시트, 좌우 비교" hidden></video>
+            <div class="slot__placeholder"><span class="t-label14">영상</span><span class="t-caption14 muted">수정 전/후, 약 10초</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="highlight" id="ios-1493">
+        <div class="highlight__text">
+          <p class="eyebrow muted">iOS · 머지됨</p>
+          <h3 class="t-h32">잠금 해제 후에도 메시지 메뉴가 유지됨</h3>
+          <p class="t-body16 muted">잠금을 푼 직후 몇 초 동안 리액션 줄, Reply, Block이 빠져 있었습니다. 이제 앱이 다시 연결되는 동안에도 동작이 유지됩니다.</p>
+          <p class="t-caption14 muted">이슈 #1491 → PR #1493 · iOS 2026.12.18 포함</p>
+          <a class="t-caption14 link" href="https://github.com/marmot-protocol/whitenoise-ios/pull/1493">github.com/marmot-protocol/whitenoise-ios/pull/1493</a>
+        </div>
+        <div class="media media--single">
+          <div class="slot slot--narrow" data-slot="ios-1493-video">
+            <video controls muted loop playsinline preload="metadata" data-src="../assets/video/ios-1493.mp4" aria-label="수정 전과 후: 잠금 해제 직후의 메시지 메뉴, 좌우 비교" hidden></video>
+            <div class="slot__placeholder"><span class="t-label14">영상</span><span class="t-caption14 muted">잠금, 해제, 메시지 길게 누르기, 약 10초</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="highlight highlight--wide" id="macos-1427">
+        <div class="highlight__text">
+          <p class="eyebrow muted">macOS · 리뷰 중</p>
+          <h3 class="t-h32">Chat Info를 닫아도 창이 넓어지지 않음</h3>
+          <p class="t-body16 muted">최소 너비에서 패널을 닫으면 창이 940pt에서 1,280pt로 커졌습니다.<br>이제 패널이 사라질 때까지 줄어든 최소 너비를 유지합니다.</p>
+          <p class="t-caption14 muted">이슈 #1419 → PR #1427</p>
+          <a class="t-caption14 link" href="https://github.com/marmot-protocol/whitenoise-mac/pull/1427">github.com/marmot-protocol/whitenoise-mac/pull/1427</a>
+        </div>
+        <div class="media media--pair">
+          <div class="slot" data-slot="macos-1427-before" data-label="수정 전">
+            <video controls muted loop playsinline preload="metadata" data-src="../assets/video/macos-1427-before.mp4" aria-label="수정 전: Chat Info를 닫으면 창이 커짐" hidden></video>
+            <div class="slot__placeholder"><span class="t-label14">수정 전</span><span class="t-caption14 muted">창이 커짐, 약 10초</span></div>
+          </div>
+          <div class="slot" data-slot="macos-1427-after" data-label="수정 후">
+            <video controls muted loop playsinline preload="metadata" data-src="../assets/video/macos-1427-after.mp4" aria-label="수정 후: Chat Info를 닫아도 창 너비가 유지됨" hidden></video>
+            <div class="slot__placeholder"><span class="t-label14">수정 후</span><span class="t-caption14 muted">창이 그대로, 약 10초</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="highlight highlight--wide" id="ios-1504">
+        <div class="highlight__text">
+          <p class="eyebrow muted">iOS · 머지됨</p>
+          <h3 class="t-h32">프로필 2개일 때도 "Switch Profile"로 일관되게</h3>
+          <p class="t-body16 muted">프로필이 2개일 때 설정 행은 다른 프로필의 이름을 보여 주었고, 3개 이상일 때는 "Switch Profile"을 보여 주었습니다. 같은 동작이 프로필 수에 따라 다르게 보였습니다. 프로필이 둘 이상이면 항상 "Switch Profile"로 보이도록 통일했습니다.</p>
+          <p class="t-caption14 muted">PR #1504, 이슈 없음 · iOS 2026.12.18 포함</p>
+          <a class="t-caption14 link" href="https://github.com/marmot-protocol/whitenoise-ios/pull/1504">github.com/marmot-protocol/whitenoise-ios/pull/1504</a>
+        </div>
+        <div class="media media--quad">
+          <div class="slot" data-slot="ios-1504-one" data-label="프로필 1개 · 변경 없음">
+            <img alt="프로필이 1개인 설정 화면: 프로필 카드 끝에 Add Profile 행이 있음." data-src="../assets/img/ios-1504-1-profile.png" width="810" height="600" loading="lazy" hidden>
+            <div class="slot__placeholder"><span class="t-label14">스크린샷</span><span class="t-caption14 muted">프로필 1개, 변경 없음</span></div>
+          </div>
+          <div class="slot" data-slot="ios-1504-before" data-label="수정 전 · 프로필 2개">
+            <img alt="수정 전 프로필 2개 설정 화면: 카드에 다른 프로필이 이름으로 표시됨." data-src="../assets/img/ios-1504-before-2-profiles.png" width="810" height="600" loading="lazy" hidden>
+            <div class="slot__placeholder"><span class="t-label14">스크린샷</span><span class="t-caption14 muted">수정 전, 프로필 2개</span></div>
+          </div>
+          <div class="slot" data-slot="ios-1504-two" data-label="수정 후 · 프로필 2개">
+            <img alt="프로필이 2개인 설정 화면: 행에 Switch Profile이라고 표시됨." data-src="../assets/img/ios-1504-2-profiles.png" width="810" height="600" loading="lazy" hidden>
+            <div class="slot__placeholder"><span class="t-label14">스크린샷</span><span class="t-caption14 muted">프로필 2개</span></div>
+          </div>
+          <div class="slot" data-slot="ios-1504-three" data-label="프로필 3개 · 변경 없음">
+            <img alt="프로필이 3개인 설정 화면: 행에 Switch Profile이라고 표시되고 아바타 두 개가 보임." data-src="../assets/img/ios-1504-3-profiles.png" width="810" height="600" loading="lazy" hidden>
+            <div class="slot__placeholder"><span class="t-label14">스크린샷</span><span class="t-caption14 muted">프로필 3개, 변경 없음</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="highlight" id="macos-1442">
+        <div class="highlight__text">
+          <p class="eyebrow muted">macOS · 드래프트</p>
+          <h3 class="t-h32">측정으로 찾아낸 입력창 레이아웃 오류</h3>
+          <p class="t-body16 muted">입력창 하단에서 hover가 바뀌면 SwiftUI가 레이아웃 한 번을 건너뛰었습니다. 애니메이션 하나를 제거하자 실행당 경고가 117~216건에서 0건으로 줄었습니다. 입력창이 사라지는 증상 자체는 재현하지 못했습니다.</p>
+          <p class="t-caption14 muted">이슈 #1422 → PR #1442</p>
+          <a class="t-caption14 link" href="https://github.com/marmot-protocol/whitenoise-mac/pull/1442">github.com/marmot-protocol/whitenoise-mac/pull/1442</a>
+        </div>
+        <div class="media media--measure">
+          <div class="measure">
+            <p class="eyebrow muted">수정 전</p>
+            <p class="t-display">117–216</p>
+            <p class="t-caption14 muted">40초 실행당 레이아웃 경고</p>
+          </div>
+          <div class="measure">
+            <p class="eyebrow muted">수정 후</p>
+            <p class="t-display">0</p>
+            <p class="t-caption14 muted">같은 테스트 5회</p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- MDK in progress -->
+    <section class="mdk" aria-labelledby="mdk-title">
+      <header class="section-head">
+        <p class="eyebrow muted">진행 중인 작업</p>
+        <h2 class="t-h36" id="mdk-title">내부 작업: MDK, 리뷰 중.</h2>
+        <p class="t-body16 muted">Rust PR 4개: 암호화된 키 백업(ncryptsec)으로 로그인하는 기능과, 그 과정에서 찾은 수정 3건. 아직 머지된 것은 없고, 하나는 메인테이너의 ACK를 받았습니다!</p>
+      </header>
+      <div class="cards cards--three">
+        <article class="card">
+          <p class="eyebrow muted">변경 요청 · 드래프트</p>
+          <h3 class="t-title24">암호화된 키 백업으로 로그인</h3>
+          <p class="t-body16 muted">MDK는 비밀번호로 암호화한 NIP-49 백업을 내보낼 수 있었지만, 그 백업으로 로그인하는 방법이 없었습니다. 새 로그인은 코어에서 복호화하고, 키 유도 전에 scrypt 비용에 상한을 두며, 한 번에 하나의 복호화만 실행합니다.</p>
+          <p class="t-caption14 muted">이슈 #4150, #4381 → PR #4151</p>
+          <a class="t-caption14 link" href="https://github.com/marmot-protocol/mdk/pull/4151">github.com/marmot-protocol/mdk/pull/4151</a>
+        </article>
+        <article class="card">
+          <p class="eyebrow muted">#4485 ACK · 아직 머지 전</p>
+          <h3 class="t-title24">기능을 만들다 찾은 경쟁 상태</h3>
+          <p class="t-body16 muted">가져오기가 삭제 중인 계정의 데이터베이스를 캐시할 수 있었습니다. 기능에서 분리해 별도의 이슈와 수정으로 올렸고, 수정이 없으면 실패하는 테스트를 함께 넣었습니다.</p>
+          <p class="t-caption14 muted">이슈 #4484 → PR #4485</p>
+          <p class="t-caption14 muted">"I'd merge this." — #4485 메인테이너 리뷰</p>
+          <a class="t-caption14 link" href="https://github.com/marmot-protocol/mdk/pull/4485">github.com/marmot-protocol/mdk/pull/4485</a>
+        </article>
+        <article class="card">
+          <p class="eyebrow muted">오픈</p>
+          <h3 class="t-title24">같은 리뷰에서 찾은 수정 2건</h3>
+          <p class="t-body16 muted">공개된 키가 설정 초기화를 거치면서 insecure 표시를 잃었고, 가져오기가 같은 라벨 아래 있던 다른 키의 계정에 동작했습니다. 둘 다 기능을 리뷰하다 찾았습니다.</p>
+          <p class="t-caption14 muted">PR #4507, #4508</p>
+          <p class="t-caption14 links-inline">
+            <a class="link" href="https://github.com/marmot-protocol/mdk/pull/4507">github.com/marmot-protocol/mdk/pull/4507</a>
+            · <a class="link" href="https://github.com/marmot-protocol/mdk/pull/4508">/4508</a>
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- In numbers -->
+    <section class="numbers" aria-labelledby="numbers-title">
+      <header class="section-head">
+        <p class="eyebrow muted">한눈에</p>
+        <h2 class="t-h36" id="numbers-title">숫자로 보기</h2>
+      </header>
+      <div class="cards cards--four">
+        <article class="card">
+          <p class="t-display">17</p>
+          <p class="t-title24">16일 동안</p>
+          <p class="t-caption14 muted">12월 6일부터 21일까지 iOS, macOS, MDK에 연 PR.</p>
+        </article>
+        <article class="card">
+          <p class="t-display">8</p>
+          <p class="t-title24">머지됨</p>
+          <p class="t-caption14 muted">전부 iOS. 7개는 이미 iOS 2026.12.18에 들어 있습니다.</p>
+        </article>
+        <article class="card">
+          <p class="t-display">6</p>
+          <p class="t-title24">직접 이슈를 올리고 직접 고친 건</p>
+          <p class="t-caption14 muted">각각 제 PR이 있습니다. 2개 머지, 4개 리뷰 중.</p>
+        </article>
+        <article class="card">
+          <p class="t-display">6</p>
+          <p class="t-title24">이슈 없이 올린 PR</p>
+          <p class="t-caption14 muted">직접 찾아서 바로 고쳤습니다. 4개 머지(iOS), 2개 리뷰 중(MDK).</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Closing -->
+    <section class="closing" aria-label="마무리">
+      <div class="closing__stage">
+      <div class="closing__questions">
+        <p class="closing__q step"><strong>UI/UX</strong>에 집착하는 개발자가 필요하신가요?</p>
+        <p class="closing__q step"><strong>실제 사용자</strong>가 겪을 버그를 찾고 싶으신가요?</p>
+      </div>
+      <div class="closing__band step">
+        <h2 class="closing__answer">Better call Jin.</h2>
+      </div>
+      <!-- Contact -->
+      <section class="contact step" aria-labelledby="contact-title">
+        <div class="qr">
+          <img src="../assets/qr.svg" width="215" height="215" alt="QR 코드: White Noise 프로필 링크. White Noise로 스캔하세요.">
+        </div>
+        <div class="contact__text">
+          <p class="eyebrow muted">연락처</p>
+          <h2 class="t-h36" id="contact-title">White Noise에서 연락해 주세요.</h2>
+          <p class="t-body16 npub" title="npub1ecad3540vtgdrne8suwufcey2hs2ng8faqxuhscrl27d7xgwk05q0z5drv">npub1ecad3540vtg…5q0z5drv</p>
+          <button class="copy" type="button" data-copy="npub1ecad3540vtgdrne8suwufcey2hs2ng8faqxuhscrl27d7xgwk05q0z5drv" data-label="npub 복사" data-done="복사됨" data-fail="직접 선택해서 복사" data-ok-status="복사됨: npub를 클립보드에 복사했습니다" data-fail-status="복사하지 못했습니다. npub를 직접 선택해서 복사해 주세요.">
+            <span class="copy__label t-label14">npub 복사</span>
+          </button>
+          <a class="t-caption14 muted link" href="https://github.com/4xvgal">github.com/4xvgal</a>
+          <span class="visually-hidden" role="status" aria-live="polite" id="copy-status"></span>
+        </div>
+      </section>
+      </div>
+    </section>
+
+    <p class="t-caption14 muted footnote">집계 기준은 2026-12-06부터 2026-12-21까지 연 PR입니다: iOS 8, macOS 4, MDK 5. 머지된 것은 iOS PR 8개입니다.</p>
+  </main>
+
+  <script src="../script.js"></script>
+  <script src="../closing-b.js"></script>
+</body>
+</html>

@@ -45,10 +45,10 @@
         await copyText(button.dataset.copy);
         button.classList.add("is-copied");
         label.textContent = done;
-        if (status) status.textContent = `${done}: npub copied to the clipboard`;
+        if (status) status.textContent = button.dataset.okStatus || `${done}: npub copied to the clipboard`;
       } catch {
-        label.textContent = "Select and copy";
-        if (status) status.textContent = "Copy failed. Select the npub and copy it manually.";
+        label.textContent = button.dataset.fail || "Select and copy";
+        if (status) status.textContent = button.dataset.failStatus || "Copy failed. Select the npub and copy it manually.";
       }
       clearTimeout(timer);
       timer = setTimeout(() => {
